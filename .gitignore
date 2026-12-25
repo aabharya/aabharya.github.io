@@ -33,3 +33,11 @@ pnpm-debug.log*
 !.yarn/sdks
 !.yarn/versions
 .pnp.*
+
+# user added
+.idea/
+/.opencode/
+/AGENTS.md
+/work/
+/knowledge/
+/evaluation/

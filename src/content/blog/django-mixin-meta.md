@@ -5,6 +5,7 @@ title: Django mixin meta
 title_seo: Django mixin meta
 slug: django-mixin-meta
 featured: false
+draft: true
 tags:
   - django
   - meta

@@ -5,7 +5,7 @@ modDatetime: 2024-04-04T17:57:37.939Z
 title: Feature Flags in Django
 title_seo: Feature Flags in Django
 slug: feature-flags-in-django
-featured: true
+featured: false
 draft: false
 tags:
   - django
