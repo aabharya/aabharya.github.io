@@ -5,7 +5,7 @@ modDatetime: 2024-02-10T16:22:37.939Z
 title: SSE and Long Polling Mechanisms in Web Development
 title_seo: SSE and Long Polling Mechanisms in Web Development
 slug: sse-long-polling-mechanisms
-featured: true
+featured: false
 draft: false
 tags:
   - polling

@@ -5,7 +5,7 @@ modDatetime: 2024-02-07T17:57:37.939Z
 title: Nginx security practices
 title_seo: Nginx Security Practices
 slug: nginx-security-practices
-featured: true
+featured: false
 draft: false
 tags:
   - nginx
